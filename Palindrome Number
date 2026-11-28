@@ -1,0 +1,21 @@
+class Solution {
+public:
+    bool isPalindrome(int x) {
+        int val=x;
+        if(x<0){
+            return false;
+        }
+       long long check{};
+       while (val!=0){
+        check=check*10+val%10;
+        val=val/10;
+
+       }
+       if(check==x){
+       return true;
+       }
+       return false;
+    }
+
+    
+};
